@@ -16,7 +16,7 @@ Alcune volte, manca un metodo strutturato e, senza di esso, si rischiano valutaz
 
 ## 04\. Fonti di dati e API utilizzate
 
-* **\[@google/genai (gemini-4-hydrogen)]:** \[Dati simulati e/o reali] – *Note termini di servizio: \[uso gratuito]*
+* **\[@google/genai (gemini-3.1-flash-lite)]:** \[Dati simulati e/o reali] – *Note termini di servizio: \[uso gratuito]*
 * **\[googleSearch]:** \[Dati reali] – *Note termini di servizio: \[uso gratuito]*
 * **\[GEMINI\_API\_KEY]:** \[Dati simulati e/o reali] – *Note termini di servizio: \[uso gratuito]*
 
